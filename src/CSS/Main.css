@@ -1,0 +1,150 @@
+/* Container */
+
+body{
+
+background: linear-gradient(to bottom, #FFFF, #ffd6e9);
+}
+.main-content-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 2rem;
+  min-height: calc(100vh - 70px);
+  
+  gap: 3rem;
+  max-width: 1000px;   /* limit max width so it doesn’t stretch full width */
+  margin-left: auto;   /* auto margins horizontally */
+  margin-right: auto;
+
+}
+
+/* Picture */
+.picture-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-pic {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin: 0;
+  padding: 0;
+}
+
+/* Description */
+.description-wrapper {
+  flex: 2;
+  max-width: 600px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  margin: 0; /* remove margin-right */
+  padding: 0 1rem; /* some horizontal padding */
+  text-align: left;
+}
+
+.description-wrapper h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #6b2d5c;
+  margin-bottom: 0.5rem;
+  text-align: left; /* keep heading left-aligned */
+}
+
+.description-wrapper p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .picture-wrapper {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .description-wrapper {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .description-wrapper h1 {
+    text-align: center; /* center heading on small screens */
+  }
+  .description-wrapper h5{
+    text-align: center; /* center heading on small screens */
+  }
+
+  .description-wrapper p {
+    text-align: justify; /* keep paragraph justified */
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .picture-wrapper {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .description-wrapper {
+    text-align: center;
+    padding: 0 1rem;
+  }
+}
+.skills-wrapper {
+  margin-top: 1.5rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.skills-wrapper h2 {
+  color: #6b2d5c;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  font-style: italic;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1.5px solid;
+  cursor: default;
+  box-shadow: 0 2px 6px rgba(107, 45, 92, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-badge:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(107, 45, 92, 0.5);
+}
